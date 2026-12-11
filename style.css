@@ -3,34 +3,40 @@
   src: url(/Inter-VariableFont_slnt,wght.ttf);
 }
 body {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
   background-color: #1c1c1c;
   font-family: Inter, Impact, Haettenschweiler, sans-serif;
 }
 
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #1f2937;
+}
+
 .container {
-  width: 550px;
-  height: 285px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   background-color: #6943ff;
   color: white;
-  padding-bottom: 40px;
+  padding: 40px;
+}
+
+h1 {
+  text-align: center;
 }
 
 .unit-container {
-  background-color: #1f2937;
   padding-top: 36px;
-  width: 550px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  flex-wrap: wrap;
+  padding: 40px;
 }
 
 input {
@@ -66,27 +72,10 @@ button {
   font-size: 20px;
 }
 
-.length-container {
-  width: 500px;
-  height: 109px;
-  background-color: #273549;
-  text-align: center;
-  margin-bottom: 23px;
-  padding-top: 31px;
-}
-
-.volume-container {
-  width: 500px;
-  height: 109px;
-  background-color: #273549;
-  text-align: center;
-  margin-bottom: 23px;
-  padding-top: 31px;
-}
-
+.length-container,
+.volume-container,
 .mass-container {
-  width: 500px;
-  height: 109px;
+  width: 90vw;
   background-color: #273549;
   text-align: center;
   margin-bottom: 23px;
